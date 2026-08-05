@@ -5,7 +5,7 @@ chrome.action.onClicked.addListener(async (tab) => {
 
     // (Optional) Light guard: only run on NotebookLM
     const url = tab.url || "";
-    const allowed = /^https:\/\/(www\.)?notebooklm\.google\.com\//.test(url);
+    const allowed = /^https:\/\/(www\.)?notebook\.google\.com\//.test(url);
     if (!allowed) {
       await chrome.scripting.executeScript({
         target: { tabId: tab.id },
